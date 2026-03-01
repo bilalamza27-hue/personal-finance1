@@ -53,7 +53,7 @@ To get a local copy up and running, follow these simple steps:
 1. **Clone the repo:**
 
    ```bash
-   git clone https://github.com/mohdsaadshaikh/cracker-finance-tracker.git
+   git clone (https://github.com/bilalamza27-hue/personal-finance1/
 
 2. **Navigate to the project directories:** make sure open two terminals
 
