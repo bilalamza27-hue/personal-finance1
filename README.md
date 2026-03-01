@@ -71,7 +71,7 @@ To get a local copy up and running, follow these simple steps:
 4. **Set up environment variables:**
 
    - Create a `.env` file in both the `/client` and `/server` directories and add these with the variables as shown below.
-   - Want env file? contact me on [Muhammad Saad Shaikh](mailto:mohammadsaad925s4s@gmail.com).
+   - Want env file? contact 
      
     **Client**
 
